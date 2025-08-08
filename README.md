@@ -2,6 +2,8 @@
 
 This is a frontend for the [iso2god-rs](https://github.com/iliazeus/iso2god-rs) program written in Rust and GTK3.
 
+![Screenshot](asset/screenshot.png "Screenshot")
+
 ### Installation
 
 You need the following things:
